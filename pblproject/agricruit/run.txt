@@ -1,0 +1,4 @@
+terminal 1 -> flask run
+terminal 2-> rq worker 
+venv\Scripts\activate
+
